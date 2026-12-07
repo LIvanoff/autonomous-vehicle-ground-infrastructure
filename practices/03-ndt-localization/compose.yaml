@@ -1,0 +1,9 @@
+services:
+  lab:
+    build: .
+    image: mirea-ndt-lab:pcl-v1
+    volumes:
+      - .:/work
+    working_dir: /work
+    environment:
+      OMP_NUM_THREADS: "4"

@@ -1,0 +1,8 @@
+{
+  "nominal_pose": {"x": 92.3791876272, "y": -241.269261561, "z": -0.0083999461, "yaw_degrees": 89.657573},
+  "cases": {
+    "near": {"dx": 1.0, "dy": 0.0, "yaw_degrees": 5.0},
+    "medium": {"dx": 3.0, "dy": 0.0, "yaw_degrees": 5.0},
+    "far": {"dx": 5.0, "dy": 0.0, "yaw_degrees": 15.0}
+  }
+}

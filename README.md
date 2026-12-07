@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | 01 | [Два робота в лабиринте](practices/01-maze-dispatcher/) | Диспетчеризация, MQTT, подтверждение команд, визуализация движения |
 | 02 | [PointPillars на лидарных данных](practices/02-pointpillars/) | Запуск 3D-детектора на CPU, nuScenes-mini, precision и recall, Rerun |
+| 03 | [Локализация NDT на карте Town01](practices/03-ndt-localization/) | PCD-карта, MCAP, начальная поза, параметры NDT, сравнение с Autoware |
 
 ## Как начать
 
